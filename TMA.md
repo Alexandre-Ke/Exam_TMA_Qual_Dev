@@ -40,3 +40,11 @@ On pourrait :
 
 
 Attention, il s'agit d'une application développé en `Python`, donc il va falloir apprendre se langage si jamais vous ne le connaissais pas encore.
+
+### Processus de traitement d'un incident
+
+Il y'a quelques messages d'erreurs qui sont mis dans l'application pour avertir d'un problème à l'utilisateur mais il va falloir que ça soit améliorer comme dit pour la maintenance de l'application.
+
+### Gestion des démandes d'évolution
+
+Prévoir de modifier l'application en fonction des demandes des différents utilisateurs et des points clés développés dans la partie maintenance de la TMA.
